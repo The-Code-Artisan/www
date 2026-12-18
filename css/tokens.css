@@ -1,11 +1,11 @@
 :root {
+    /*Colors*/
     --paper: #f4efe4;
     --ink: #1b1c1d;
     --accent: #e16c2c;
     --second: #744574;
 
     /*Fonts*/
-
     --font-display: "League Spartan", sans-serif;
     --font-body: "Karla", sans-serif;
 
@@ -21,7 +21,6 @@
 
     /*Utopia Spacing*/
     /* @link https://utopia.fyi/space/calculator?c=360,18,1.25,1440,20,1.414,5,1,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
-
     --space-3xs: clamp(0.3125rem, 0.3125rem + 0vw, 0.3125rem);
     --space-2xs: clamp(0.5625rem, 0.5417rem + 0.0926vw, 0.625rem);
     --space-xs: clamp(0.875rem, 0.8542rem + 0.0926vw, 0.9375rem);
@@ -46,18 +45,8 @@
     --space-s-l: clamp(1.125rem, 0.6667rem + 2.037vw, 2.5rem);
 
     /* Utopia Grid*/
+    /* @link https://utopia.fyi/grid/calculator?c=360,18,1.25,1440,20,1.414,5,1,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
     --grid-max-width: 77.50rem;
     --grid-gutter: var(--space-s-l, clamp(1.125rem, 0.5625rem + 2.5vw, 2.5rem));
     --grid-columns: 12;
-}
-
-.u-container {
-    max-width: var(--grid-max-width);
-    padding-inline: var(--grid-gutter);
-    margin-inline: auto;
-}
-
-.u-grid {
-    display: grid;
-    gap: var(--grid-gutter);
 }
