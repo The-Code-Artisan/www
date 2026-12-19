@@ -1,6 +1,6 @@
 body {
-    background: var(--paper);
-    color: var(--ink);
+    background: var(--surface);
+    color: var(--text);
     font-family: var(--font-body);
     font-size: var(--step-0);
 }
@@ -33,6 +33,22 @@ p {
     max-width: var(--measure);
 }
 
+a {
+    color: var(--link);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    text-decoration-thickness: 4px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+}
+
+/* Utilities */
 .u-container {
     max-width: var(--grid-max-width);
     padding-inline: var(--grid-gutter);
@@ -43,4 +59,73 @@ p {
     display: grid;
     gap: var(--grid-gutter);
     grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+}
+
+.theme-ink {
+    --surface: var(--ink);
+    --text: var(--paper);
+    --link: var(--paper);
+    --focus: var(--paper);
+
+    background: var(--surface);
+    color: var(--text);
+}
+
+
+/* Components */
+.skip-link {
+    position: absolute;
+    top: var(--space-s);
+    left: var(--space-s);
+    z-index: 10;
+
+    padding: var(--space-2xs) var(--space-s);
+    background: var(--ink);
+    color: var(--paper);
+
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding-inline: var(--space-s);
+
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+
+    border-radius: 999px;
+    border: 3px solid currentColor;
+
+    gap: var(--space-2xs);
+
+    transition: background-color 0.2s ease;
+}
+
+.button--primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--ink);
+}
+
+.button--primary:hover {
+    background: color-mix(in srgb, var(--accent) 95%, var(--paper));
+    border-color: color-mix(in srgb, var(--accent) 95%, var(--paper));
+}
+
+.button--outline {
+    background: transparent;
+    color: inherit;
+}
+
+.button--outline:hover {
+    background: color-mix(in srgb, currentColor 5%, transparent);
 }

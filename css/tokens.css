@@ -6,6 +6,12 @@
     --second: #744574;
     --earth: #3f7cc9;
 
+    /*Color Roles*/
+    --surface: var(--paper);
+    --text: var(--ink);
+    --link: var(--second);
+    --focus: var(--ink);
+
     /*Fonts*/
     --font-display: "League Spartan", sans-serif;
     --font-body: "Karla", sans-serif;
