@@ -129,3 +129,39 @@ a:hover {
 .button--outline:hover {
     background: color-mix(in srgb, currentColor 5%, transparent);
 }
+
+
+/*Sections*/
+.site-header {
+    padding-block: var(--space-s-m);
+}
+
+.site-header__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2xs) var(--space-m);
+}
+
+.site-nav {
+    display: flex;
+    gap: var(--space-s-m);
+    list-style: none;
+    padding: 0;
+}
+
+.site-nav a {
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.site-logo {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--step-1);
+    text-decoration: none;
+}
