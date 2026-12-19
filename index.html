@@ -116,14 +116,24 @@
         </div>
     </section>
 
-    <section id="contact" class="theme-ink" aria-labelledby="contact-title">
-        <div class="u-container">
+    <section id="contact" class="contact theme-ink" aria-labelledby="contact-title">
+        <div class="u-container flow">
             <h2 id="contact-title">TK: closing line</h2>
-            <p>TK: one sentence inviting people to start</p>
+            <p class="contact__lead">TK: one sentence inviting people to start</p>
 
-            <a href="https://wa.me" class="button button--primary">Whatsapp us</a>
-            <a href="mailto:TK" class="button button--outline">Email</a>
-            <p>dev@thecodeartisan.com</p>
+            <div class="contact__actions">
+                <a href="https://wa.me" class="button button--primary">WhatsApp us</a>
+                <a href="mailto:dev@thecodeartisan.com" class="button button--outline">Email us</a>
+            </div>
+            <p class="contact__email">dev@thecodeartisan.com</p>
+        </div>
+
+        <div class="signal" aria-hidden="true">
+            <div class="signal__ring"></div>
+            <div class="signal__ring"></div>
+            <div class="signal__ring"></div>
+            <div class="signal__earth"></div>
+            <div class="signal__sat"></div>
         </div>
     </section>
 </main>
@@ -132,7 +142,7 @@
     <div class="u-container site-footer__inner">
         <p>© 2026 the code artisan · made by hand in India</p>
         <a class="site-footer__badge" href="https://notbyai.fyi">
-            <img src="images/not-by-ai.svg" alt="Developed by human, not by AI" width="131" height="42">
+            <img src="images/not-by-ai.svg" alt="Developed by a human, not by AI" width="131" height="42">
         </a>
     </div>
 </footer>

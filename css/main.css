@@ -71,6 +71,10 @@ a:hover {
     color: var(--text);
 }
 
+.flow > * + * {
+    margin-block-start: var(--flow-space, 1em);
+}
+
 
 /* Components */
 .skip-link {
@@ -166,6 +170,155 @@ a:hover {
     text-decoration: none;
 }
 
+/*Contact*/
+.contact {
+    --flow-space: var(--space-m);
+    --earth-size: clamp(9rem, 28vw, 20rem);
+
+    position: relative;
+    overflow: hidden;
+    padding-block-start: var(--space-xl-2xl);
+    padding-block-end: var(--space-2xl-3xl);
+}
+
+.contact .u-container {
+    position: relative;
+    z-index: 1;
+}
+
+.contact h2 {
+    font-size: var(--step-4);
+    font-weight: 800;
+    line-height: 1.05;
+    max-width: 12ch;
+}
+
+.contact__lead {
+    --flow-space: var(--space-xs);
+}
+
+.contact__actions {
+    --flow-space: var(--space-m);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+}
+
+.contact__email {
+    --flow-space: var(--space-xs);
+    font-size: var(--step--1);
+    opacity: 0.85;
+}
+
+.signal {
+    position: absolute;
+    right: calc(var(--earth-size) * -0.25);
+    bottom: calc(var(--earth-size) * -0.25);
+    width: var(--earth-size);
+    aspect-ratio: 1;
+}
+
+.signal__earth {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: var(--earth);
+}
+
+.signal__earth::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(to right, transparent 50%,
+    color-mix(in srgb, var(--ink) 40%, transparent) 50%);
+}
+
+.signal__ring {
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--paper);
+    border-radius: 50%;
+}
+
+.signal__ring:nth-child(1) {
+    transform: scale(1.5);
+    opacity: 0.35;
+}
+
+.signal__ring:nth-child(2) {
+    transform: scale(2.1);
+    opacity: 0.2;
+}
+
+.signal__ring:nth-child(3) {
+    transform: scale(2.7);
+    opacity: 0.1;
+}
+
+@keyframes signal-pulse {
+    from {
+        transform: scale(1);
+        opacity: 0.55;
+    }
+    to {
+        transform: scale(3.2);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .signal__ring {
+        animation: signal-pulse 6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+
+    .signal__ring:nth-child(2) {
+        animation-delay: -2s;
+    }
+
+    .signal__ring:nth-child(3) {
+        animation-delay: -4s;
+    }
+}
+
+.signal__sat {
+    position: absolute;
+    top: -70%;
+    left: 40%;
+    width: 1rem;
+    aspect-ratio: 1;
+    background: var(--accent);
+    transform: rotate(12deg);
+}
+
+.signal__sat::before,
+.signal__sat::after {
+    content: "";
+    position: absolute;
+    top: 0.3rem;
+    width: 1.25rem;
+    height: 0.4rem;
+    background: var(--paper);
+}
+
+@media (min-width: 40em) {
+    .signal__sat {
+        top: -38%;
+        left: -75%;
+    }
+
+}
+
+.signal__sat::before {
+    right: 100%
+}
+
+.signal__sat::after {
+    left: 100%
+}
+
+
+/*Footer*/
 .site-footer {
     padding-block: var(--space-s);
     font-size: var(--step--1);
@@ -179,7 +332,7 @@ a:hover {
     gap: var(--space-2xs) var(--space-m);
 }
 
-.site-footer_badge img {
+.site-footer__badge img {
     height: 42px;
     width: auto;
 }
