@@ -4,10 +4,14 @@
     --ink: #1b1c1d;
     --accent: #e16c2c;
     --second: #744574;
+    --earth: #3f7cc9;
 
     /*Fonts*/
     --font-display: "League Spartan", sans-serif;
     --font-body: "Karla", sans-serif;
+
+    /*Layout*/
+    --measure: 65ch;
 
     /*Utopia Type*/
     /* @link https://utopia.fyi/type/calculator?c=360,18,1.25,1440,20,1.414,5,1,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
