@@ -165,3 +165,21 @@ a:hover {
     font-size: var(--step-1);
     text-decoration: none;
 }
+
+.site-footer {
+    padding-block: var(--space-s);
+    font-size: var(--step--1);
+}
+
+.site-footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2xs) var(--space-m);
+}
+
+.site-footer_badge img {
+    height: 42px;
+    width: auto;
+}
