@@ -134,6 +134,15 @@ a:hover {
     background: color-mix(in srgb, currentColor 5%, transparent);
 }
 
+.button--small {
+    min-height: 2rem;
+    padding-inline: var(--space-xs);
+    border-width: 2px;
+    font-size: var(--step--1);
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
 
 /*Sections*/
 .site-header {
@@ -168,6 +177,80 @@ a:hover {
     font-weight: 700;
     font-size: var(--step-1);
     text-decoration: none;
+}
+
+/*Team*/
+.team {
+    padding-block: var(--space-2xl-3xl);
+}
+
+.team__lead {
+    --flow-space: var(--space-xs);
+}
+
+.team-list {
+    --flow-space: var(--space-l);
+    list-style: none;
+    padding: 0;
+
+    display: grid;
+    gap: var(--space-m);
+}
+
+.team-card {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: var(--space-s);
+    align-items: start;
+    align-content: start;
+}
+
+.team-card:not(:last-child) {
+    padding-block-end: var(--space-m);
+    border-block-end: 2px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+.team-card h3 {
+    font-size: var(--step-1);
+    font-weight: 700;
+}
+
+.team-card__body {
+    --flow-space: var(--space-2xs);
+}
+
+.team-card__links {
+    --flow-space: var(--space-xs);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs);
+    list-style: none;
+    padding: 0;
+}
+
+@media (min-width: 48em) {
+    .team-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-l);
+    }
+
+    .team-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .team-card:not(:last-child) {
+        padding-block-end: 0;
+        border-block-end: 0;
+    }
+}
+
+.team-card__photo {
+    max-width: 14rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: color-mix(in srgb, currentColor 10%, transparent);
+    width: 100%;
+    object-fit: cover;
 }
 
 /*Contact*/
