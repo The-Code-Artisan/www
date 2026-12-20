@@ -15,6 +15,8 @@
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/main.css">
+
+    <script src="js/main.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -46,33 +48,139 @@
         </div>
     </section>
 
-    <section id="work" aria-labelledby="work-title">
-        <div class="u-container">
+    <section id="work" class="work" aria-labelledby="work-title">
+        <div class="u-container flow">
             <h2 id="work-title">work</h2>
-            <p>TK: One line introducing work</p>
+            <p class="work__lead">TK: one line introducing the work</p>
 
-            <article>
-                <h3>augicurgam.in</h3>
-                <p>A government website</p>
-                <p>TK: one line on what the site does for school</p>
+            <div class="work__stack">
+                <article class="project is-active" aria-labelledby="project-1-title">
+                    <div class="project__card">
+                        <div class="project__media">
+                            <div class="project__photo"></div>
+                        </div>
+                        <div class="project__body flow">
+                            <p class="project__meta">
+                                <span class="status">live</span>
+                                school website
+                            </p>
+                            <h3 id="project-1-title">augicurgam.in</h3>
+                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
+                            <p>TK: one line on what the site does for the school.</p>
+                            <ul class="tags" role="list">
+                                <li>website</li>
+                                <li>content</li>
+                            </ul>
+                            <div class="project__nav">
+                                <button type="button" class="project__arrow" data-direction="previous"
+                                        aria-label="Previous Project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
+                                        <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                                <p class="project__count">1 / 3</p>
+                                <button type="button" class="project__arrow" data-direction="next"
+                                        aria-label="Next project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M20.5 12 13 6v12Z" fill="currentColor"/>
+                                        <path d="M3 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <figure class="project__quote theme-ink">
+                        <blockquote><p>TK: a real quote from the school</p></blockquote>
+                        <figcaption>TK:name, role, organization</figcaption>
+                    </figure>
+                </article>
 
-                <figure>
-                    <blockquote>TK: a real quote</blockquote>
-                    <figcaption>TK: name, role, organization</figcaption>
-                </figure>
-            </article>
+                <article class="project" inert aria-labelledby="project-2-title">
+                    <div class="project__card">
+                        <div class="project__media">
+                            <div class="project__photo"></div>
+                        </div>
+                        <div class="project__body flow">
+                            <p class="project__meta">
+                                <span class="status">live</span>
+                                school website
+                            </p>
+                            <h3 id="project-2-title">cab booking app</h3>
+                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
+                            <p>TK: one line on what the site does for the school.</p>
+                            <ul class="tags" role="list">
+                                <li>website</li>
+                                <li>content</li>
+                            </ul>
+                            <div class="project__nav">
+                                <button type="button" class="project__arrow" data-direction="previous"
+                                        aria-label="Previous Project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
+                                        <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                                <p class="project__count">2 / 3</p>
+                                <button type="button" class="project__arrow" data-direction="next"
+                                        aria-label="Next project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M20.5 12 13 6v12Z" fill="currentColor"/>
+                                        <path d="M3 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <figure class="project__quote theme-ink">
+                        <blockquote><p>TK: a real quote from the school</p></blockquote>
+                        <figcaption>TK:name, role, organization</figcaption>
+                    </figure>
+                </article>
 
-            <div class="work-controls">
-                <button type="button" aria-label="Previous project">
-                    <span aria-hidden="true">←</span>
-                </button>
-                <p>1 / 3</p>
-                <button type="button" aria-label="Next project">
-                    <span aria-hidden="true">→</span>
-                </button>
+                <article class="project" inert aria-labelledby="project-3-title">
+                    <div class="project__card">
+                        <div class="project__media">
+                            <div class="project__photo"></div>
+                        </div>
+                        <div class="project__body flow">
+                            <p class="project__meta">
+                                <span class="status">live</span>
+                                school website
+                            </p>
+                            <h3 id="project-3-title">hospital app</h3>
+                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
+                            <p>TK: one line on what the site does for the school.</p>
+                            <ul class="tags" role="list">
+                                <li>website</li>
+                                <li>content</li>
+                            </ul>
+                            <div class="project__nav">
+                                <button type="button" class="project__arrow" data-direction="previous"
+                                        aria-label="Previous Project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
+                                        <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                                <p class="project__count">3 / 3</p>
+                                <button type="button" class="project__arrow" data-direction="next"
+                                        aria-label="Next project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M20.5 12 13 6v12Z" fill="currentColor"/>
+                                        <path d="M3 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <figure class="project__quote theme-ink">
+                        <blockquote><p>TK: a real quote from the school</p></blockquote>
+                        <figcaption>TK:name, role, organization</figcaption>
+                    </figure>
+                </article>
             </div>
-
-
+            <p class="u-visually-hidden" aria-live="polite" id="work-status"></p>
         </div>
     </section>
 
