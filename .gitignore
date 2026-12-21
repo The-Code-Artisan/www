@@ -157,3 +157,8 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 
 .DS_Store
+
+# Local-only: marked backups and the export script
+source-images-bak/
+scripts/
+export-images.sh
