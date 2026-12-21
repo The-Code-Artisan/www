@@ -137,7 +137,7 @@
 
         <div class="u-container flow intro__content">
             <h1 id="intro-title">tech made for humans, by humans</h1>
-            <p>TK: The Code Artisan is a studio based in India</p>
+            <p class="intro__lead">TK: The Code Artisan is a studio based in India</p>
             <div class="button-row">
                 <a class="button button--primary" href="#work">see our work</a>
                 <a class="button button--outline" href="#contact">work with us</a>
@@ -149,35 +149,35 @@
     <section id="work" class="work" aria-labelledby="work-title">
         <div class="u-container flow">
             <h2 id="work-title">work</h2>
-            <p class="work__lead">TK: one line introducing the work</p>
+            <p class="work__lead">An accounting firm, a city&rsquo;s rickshaw booths, a state&rsquo;s schools and a hospital. A few of the organisations we&rsquo;ve built for.</p>
 
             <div class="work__stack">
                 <article class="project is-active" aria-labelledby="project-1-title">
                     <div class="project__card">
                         <div class="project__media">
-                            <div class="project__photo"></div>
+                            <picture>
+                                <source srcset="images/work/hsa-india.avif" type="image/avif">
+                                <img class="project__photo" src="images/work/hsa-india.webp" alt="HSA India home page, with the headline &ldquo;Driving Business Excellence Through Precision&rdquo; over a glass office building" width="860" height="800">
+                            </picture>
                         </div>
                         <div class="project__body flow">
                             <p class="project__meta">
                                 <span class="status">live</span>
-                                school website
+                                website and CMS
                             </p>
-                            <h3 id="project-1-title">augicurgam.in</h3>
-                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
-                            <p>TK: one line on what the site does for the school.</p>
-                            <ul class="tags" role="list">
-                                <li>website</li>
-                                <li>content</li>
-                            </ul>
+                            <h3 id="project-1-title">HSA India LLP, Pune</h3>
+                            <p>A firm of chartered accountants and company secretaries</p>
+                            <p>A new website for the firm with its own content system built in, so their team can update services, clients and contact details without calling a developer.</p>
+                            <p><a class="button button--outline button--small" href="https://www.hsaindia.in/" target="_blank" rel="noopener">hsaindia.in<span class="u-visually-hidden"> (opens in a new tab)</span></a></p>
                             <div class="project__nav">
                                 <button type="button" class="project__arrow" data-direction="previous"
-                                        aria-label="Previous Project">
+                                        aria-label="Previous project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
                                         <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
                                         <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
                                     </svg>
                                 </button>
-                                <p class="project__count">1 / 3</p>
+                                <p class="project__count">1 / 4</p>
                                 <button type="button" class="project__arrow" data-direction="next"
                                         aria-label="Next project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -189,7 +189,7 @@
                         </div>
                     </div>
                     <figure class="project__quote theme-ink">
-                        <blockquote><p>TK: a real quote from the school</p></blockquote>
+                        <blockquote><p>TK: a real quote from HSA India</p></blockquote>
                         <figcaption>TK:name, role, organization</figcaption>
                     </figure>
                 </article>
@@ -197,29 +197,29 @@
                 <article class="project" inert aria-labelledby="project-2-title">
                     <div class="project__card">
                         <div class="project__media">
-                            <div class="project__photo"></div>
+                            <picture>
+                                <source srcset="images/work/rickshaw-mitra.avif" type="image/avif">
+                                <img class="project__photo" src="images/work/rickshaw-mitra.webp" alt="Rickshaw Mitra home page, with a cartoon auto-rickshaw and options for prepaid and shared rides" width="960" height="869">
+                            </picture>
                         </div>
                         <div class="project__body flow">
                             <p class="project__meta">
                                 <span class="status">live</span>
-                                school website
+                                booking platform
                             </p>
-                            <h3 id="project-2-title">cab booking app</h3>
-                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
-                            <p>TK: one line on what the site does for the school.</p>
-                            <ul class="tags" role="list">
-                                <li>website</li>
-                                <li>content</li>
-                            </ul>
+                            <h3 id="project-2-title">Rickshaw Mitra, Pune</h3>
+                            <p>For a rickshaw and taxi union in Pune</p>
+                            <p>Booths create trips, drivers take them in an Android app with live location, and passengers follow their ride with a trip code. Live as Rickshaw Mitra and Taxi Mitra, and run by us for two years.</p>
+                            <p><a class="button button--outline button--small" href="https://rickshawmitra.org/" target="_blank" rel="noopener">rickshawmitra.org<span class="u-visually-hidden"> (opens in a new tab)</span></a></p>
                             <div class="project__nav">
                                 <button type="button" class="project__arrow" data-direction="previous"
-                                        aria-label="Previous Project">
+                                        aria-label="Previous project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
                                         <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
                                         <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
                                     </svg>
                                 </button>
-                                <p class="project__count">2 / 3</p>
+                                <p class="project__count">2 / 4</p>
                                 <button type="button" class="project__arrow" data-direction="next"
                                         aria-label="Next project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -239,29 +239,70 @@
                 <article class="project" inert aria-labelledby="project-3-title">
                     <div class="project__card">
                         <div class="project__media">
-                            <div class="project__photo"></div>
+                            <picture>
+                                <source srcset="images/work/uttarakhand-schools.avif" type="image/avif">
+                                <img class="project__photo" src="images/work/uttarakhand-schools.webp" alt="Website of Atal Utkrisht Government Model Inter College Nagnath, with its menu and a photo of the college building" width="900" height="869">
+                            </picture>
                         </div>
                         <div class="project__body flow">
                             <p class="project__meta">
                                 <span class="status">live</span>
-                                school website
+                                10 school websites
                             </p>
-                            <h3 id="project-3-title">hospital app</h3>
-                            <p>A government intermediate college in Urgam, Uttarakhand · built by Prajjwal</p>
-                            <p>TK: one line on what the site does for the school.</p>
-                            <ul class="tags" role="list">
-                                <li>website</li>
-                                <li>content</li>
-                            </ul>
+                            <h3 id="project-3-title">Government schools of Uttarakhand</h3>
+                            <p>With the Uttarakhand education department</p>
+                            <p>Around ten schools across the state each got their own site for admissions, results, staff, notices and photos, so parents find what they need without a trip to the office.</p>
+                            <p><a class="button button--outline button--small" href="https://www.augmicnagnath.in/" target="_blank" rel="noopener">augmicnagnath.in<span class="u-visually-hidden"> (opens in a new tab)</span></a></p>
                             <div class="project__nav">
                                 <button type="button" class="project__arrow" data-direction="previous"
-                                        aria-label="Previous Project">
+                                        aria-label="Previous project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
                                         <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
                                         <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
                                     </svg>
                                 </button>
-                                <p class="project__count">3 / 3</p>
+                                <p class="project__count">3 / 4</p>
+                                <button type="button" class="project__arrow" data-direction="next"
+                                        aria-label="Next project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M20.5 12 13 6v12Z" fill="currentColor"/>
+                                        <path d="M3 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <figure class="project__quote theme-ink">
+                        <blockquote><p>TK: a real quote from the school</p></blockquote>
+                        <figcaption>TK:name, role, organization</figcaption>
+                    </figure>
+                </article>
+
+                <article class="project" inert aria-labelledby="project-4-title">
+                    <div class="project__card">
+                        <div class="project__media">
+                            <picture>
+                                <source srcset="images/work/aarogya-mitra.avif" type="image/avif">
+                                <img class="project__photo" src="images/work/aarogya-mitra.webp" alt="Aarogya Mitra sign-in page: &ldquo;One workspace for your whole hospital&rdquo;, with departments, admissions and role-based access" width="670" height="800">
+                            </picture>
+                        </div>
+                        <div class="project__body flow">
+                            <p class="project__meta">
+                                <span class="status status--dev">in development</span>
+                                hospital app
+                            </p>
+                            <h3 id="project-4-title">Sassoon General Hospital, Pune</h3>
+                            <p>Aarogya Mitra, a hospital management app for Sassoon and other hospitals</p>
+                            <p>One workspace for a whole hospital. Admins set up departments and wards, doctors admit and refer patients, and staff follow their ward, each with access only to what their role needs.</p>
+                            <div class="project__nav">
+                                <button type="button" class="project__arrow" data-direction="previous"
+                                        aria-label="Previous project">
+                                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M3.5 12 11 6v12Z" fill="currentColor"/>
+                                        <path d="M10 12h11" stroke="currentColor" stroke-width="3"/>
+                                    </svg>
+                                </button>
+                                <p class="project__count">4 / 4</p>
                                 <button type="button" class="project__arrow" data-direction="next"
                                         aria-label="Next project">
                                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -297,9 +338,12 @@
                         <h3>Prajjwal</h3>
                         <p>TK: What prajjwal is best at</p>
                         <ul class="team-card__links" role="list">
-                            <li><a class="button button--outline button--small" href="https://www.linkedin.com/in/prajjwaldimri/">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="https://github.com/prajjwaldimri">GitHub</a></li>
-                            <li><a class="button button--outline button--small" href="https://prajjwal.me">Website</a></li>
+                            <li><a class="button button--outline button--small"
+                                   href="https://www.linkedin.com/in/prajjwaldimri/">LinkedIn</a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/prajjwaldimri">GitHub</a>
+                            </li>
+                            <li><a class="button button--outline button--small" href="https://prajjwal.me">Website</a>
+                            </li>
                         </ul>
                     </div>
                 </li>
@@ -312,20 +356,26 @@
                         <h3>Pranay</h3>
                         <p>TK: What pranay is best at</p>
                         <ul class="team-card__links" role="list">
-                            <li><a class="button button--outline button--small" href="https://www.linkedin.com/in/pranayhpatle/">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="https://github.com/patlepranay">GitHub</a></li>
-                            <li><a class="button button--outline button--small" href="https://www.pranayhpatle.online">Website</a></li>
+                            <li><a class="button button--outline button--small"
+                                   href="https://www.linkedin.com/in/pranayhpatle/">LinkedIn</a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/patlepranay">GitHub</a>
+                            </li>
+                            <li><a class="button button--outline button--small" href="https://www.pranayhpatle.online">Website</a>
+                            </li>
                         </ul>
                     </div>
                 </li>
                 <li class="team-card">
-                    <div class="team-card__photo"></div>
+                    <picture>
+                        <source srcset="images/team/subarna.avif" type="image/avif">
+                        <img class="team-card__photo" src="images/team/subarna.webp" alt="" width="480" height="480">
+                    </picture>
                     <div class="team-card__body flow">
                         <h3>Subarna</h3>
                         <p>TK: What subarna is good at</p>
                         <ul class="team-card__links" role="list">
-                            <li><a class="button button--outline button--small" href="TK">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="TK">GitHub</a></li>
+                            <li><a class="button button--outline button--small" href="https://www.linkedin.com/in/subarnadhar/">LinkedIn</a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/subarnadhar">GitHub</a></li>
                         </ul>
                     </div>
                 </li>

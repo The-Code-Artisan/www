@@ -222,6 +222,14 @@ a:hover {
     padding-block: calc(var(--space-3xl) + var(--space-xl-2xl)) var(--space-2xl-3xl);
 }
 
+.intro__lead {
+    --flow-space: var(--space-s);
+}
+
+.intro .button-row {
+    --flow-space: var(--space-l);
+}
+
 .intro__scene {
     position: absolute;
     inset: 0;
@@ -383,6 +391,11 @@ a:hover {
     grid-area: 1/1;
 }
 
+.project {
+    display: flex;
+    flex-direction: column;
+}
+
 .project:not(.is-active) {
     visibility: hidden;
 }
@@ -392,6 +405,25 @@ a:hover {
     border: 3px solid var(--ink);
     border-radius: 2rem;
     overflow: hidden;
+    flex: 1;
+}
+
+.project__media {
+    display: flex;
+    background: var(--ink);
+}
+
+.project__photo {
+    width: 100%;
+    aspect-ratio: 4/3;
+    background: color-mix(in srgb, var(--paper) 80%, var(--ink));
+    object-fit: cover;
+    object-position: top;
+    height: auto;
+}
+
+.project__media picture {
+    display: contents;
 }
 
 @media (min-width: 48em) {
@@ -408,24 +440,22 @@ a:hover {
     }
 }
 
-.project__media {
-    display: flex;
-    align-items: flex-end;
-    padding: var(--space-s) var(--space-s) 0;
-    background: var(--ink);
-}
-
-.project__photo {
-    width: 100%;
-    aspect-ratio: 4/3;
-    border-radius: 999px 999px 0 0;
-    background: color-mix(in srgb, var(--paper) 80%, var(--ink));
-    object-fit: cover;
-}
-
 .project__body {
     --flow-space: var(--space-xs);
     padding: var(--space-m);
+    display: flex;
+    flex-direction: column;
+}
+
+.project__body > .project__nav {
+    margin-block-start: auto;
+    padding-block-start: var(--space-m);
+}
+
+@media (min-width: 48em) {
+    .project__media {
+        contain: size;
+    }
 }
 
 .project h3 {
