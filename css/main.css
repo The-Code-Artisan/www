@@ -183,8 +183,8 @@ a:hover {
 
 .site-header__inner {
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+    align-items: baseline;
+    justify-content: space-between;
     gap: var(--space-2xs) var(--space-m);
 }
 
@@ -210,6 +210,23 @@ a:hover {
     font-weight: 700;
     font-size: var(--step-1);
     text-decoration: none;
+    white-space: nowrap;
+}
+
+@media (max-width: 30em) {
+    .site-logo {
+        font-size: var(--step-0);
+    }
+
+    .site-nav {
+        gap: var(--space-xs);
+    }
+
+    /* Karla's lowercase is ~17% taller than League Spartan's at the same
+       font-size, so match the x-heights instead of the pixel sizes */
+    .site-nav a {
+        font-size-adjust: ex-height 0.41;
+    }
 }
 
 /*Intro*/
@@ -252,6 +269,7 @@ a:hover {
         display: flex;
         flex-direction: column;
         justify-content: space-between;
+        padding-block-start: calc(var(--space-2xl) + var(--space-l));
         padding-block-end: 0;
     }
 
@@ -263,12 +281,11 @@ a:hover {
         display: block;
         position: static;
         order: 1;
+        flex: 1 1 0;
+        min-height: 12rem;
         height: auto;
-        aspect-ratio: 1400/1520;
-        margin-block-start: calc(var(--space-l) * -1);
         overflow: visible;
-        width: min(100%, 32rem);
-        align-self: center;
+        width: 100%;
     }
 }
 
@@ -378,7 +395,7 @@ a:hover {
 .work__stack {
     --flow-space: var(--space-l);
     display: grid;
-    grid-template-rows: auto auto;
+    gap: var(--space-xl-2xl);
     view-transition-name: projects;
 }
 
@@ -387,15 +404,23 @@ a:hover {
     animation-timing-function: ease;
 }
 
-.work__stack > .project {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-    display: grid;
-    grid-template-rows: subgrid;
-}
+/* Slider from 48em up; on phones the projects stack */
+@media (min-width: 48em) {
+    .work__stack {
+        grid-template-rows: auto auto;
+        gap: 0;
+    }
 
-.project:not(.is-active) {
-    visibility: hidden;
+    .work__stack > .project {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        display: grid;
+        grid-template-rows: subgrid;
+    }
+
+    .project:not(.is-active) {
+        visibility: hidden;
+    }
 }
 
 .project__card {
@@ -412,7 +437,6 @@ a:hover {
 
 .project__photo {
     width: 100%;
-    aspect-ratio: 4/3;
     background: color-mix(in srgb, var(--paper) 80%, var(--ink));
     object-fit: cover;
     object-position: top;
@@ -432,9 +456,6 @@ a:hover {
         align-items: stretch;
     }
 
-    .project__photo {
-        aspect-ratio: auto;
-    }
 }
 
 .project__body {
@@ -498,10 +519,16 @@ a:hover {
 
 .project__nav {
     --flow-space: var(--space-m);
-    display: flex;
+    display: none;
     align-items: center;
     justify-content: flex-end;
     gap: var(--space-xs);
+}
+
+@media (min-width: 48em) {
+    .project__nav {
+        display: flex;
+    }
 }
 
 .project__arrow {

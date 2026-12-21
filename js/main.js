@@ -5,14 +5,25 @@ const projects = stack.querySelectorAll(".project");
 const status = document.querySelector('#work-status');
 let current = 0;
 
+// The slider only runs from 48em up; on phones every project is shown
+const slider = window.matchMedia("(min-width: 48em)");
+
+function syncInert() {
+    projects.forEach((project, i) => {
+        project.inert = slider.matches && i !== current;
+    });
+}
+
+syncInert();
+slider.addEventListener("change", syncInert);
+
 function show(index) {
     projects[current].classList.remove("is-active");
-    projects[current].inert = true;
 
     current = (index + projects.length) % projects.length;
 
     projects[current].classList.add("is-active");
-    projects[current].inert = false;
+    syncInert();
 
     const title = projects[current].querySelector('h3').textContent;
     status.textContent = `Project ${current + 1} of ${projects.length}: ${title}`;
