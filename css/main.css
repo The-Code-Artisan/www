@@ -48,6 +48,12 @@ a:hover {
     outline-offset: 3px;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
 /* Utilities */
 .u-container {
     max-width: var(--grid-max-width);
@@ -152,6 +158,12 @@ a:hover {
     font-weight: 500;
 }
 
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+}
+
 .icon {
     display: block;
     width: 1.4rem;
@@ -185,6 +197,7 @@ a:hover {
 
 .site-nav a {
     text-decoration: none;
+    padding-block: 0.35em;
 }
 
 .site-nav a:hover {
@@ -202,8 +215,11 @@ a:hover {
 /*Intro*/
 .intro {
     position: relative;
+    display: grid;
+    align-content: center;
+    padding-block: var(--space-3xl);
     overflow: hidden;
-    min-height: 85svh;
+    min-height: 100svh;
     padding-block: calc(var(--space-3xl) + var(--space-xl-2xl)) var(--space-2xl-3xl);
 }
 
@@ -214,6 +230,10 @@ a:hover {
     height: 100%;
 }
 
+.intro__scene--desktop {
+    overflow: visible;
+}
+
 .intro__scene--phone {
     display: none;
 }
@@ -222,7 +242,7 @@ a:hover {
     .intro {
         display: flex;
         flex-direction: column;
-        min-height: 0;
+        justify-content: space-between;
         padding-block-end: 0;
     }
 
@@ -238,12 +258,15 @@ a:hover {
         aspect-ratio: 1400/1520;
         margin-block-start: calc(var(--space-l) * -1);
         overflow: visible;
+        width: min(100%, 32rem);
+        align-self: center;
     }
 }
 
 .intro__content {
     position: relative;
     z-index: 1;
+    width: 100%;
 }
 
 .intro h1 {
@@ -339,7 +362,7 @@ a:hover {
 /*Work*/
 
 .work {
-    padding-block: var(--space-2xl-3xl);
+    padding-block: var(--space-xl-2xl);
 }
 
 .work__lead {
@@ -375,6 +398,14 @@ a:hover {
 @media (min-width: 48em) {
     .project__card {
         grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    }
+
+    .project__media {
+        align-items: stretch;
+    }
+
+    .project__photo {
+        aspect-ratio: auto;
     }
 }
 
@@ -491,7 +522,7 @@ a:hover {
 
 /*Team*/
 .team {
-    padding-block: var(--space-2xl-3xl);
+    padding-block: var(--space-xl-2xl);
 }
 
 .team__lead {
@@ -606,9 +637,15 @@ a:hover {
 .signal {
     position: absolute;
     right: calc(var(--earth-size) * -0.25);
-    bottom: calc(var(--earth-size) * -0.25);
+    bottom: calc(var(--earth-size) * -0.5);
     width: var(--earth-size);
     aspect-ratio: 1;
+}
+
+@media (min-width: 48em) {
+    .signal {
+        bottom: calc(var(--earth-size) * -0.25);
+    }
 }
 
 .signal__earth {
@@ -682,6 +719,7 @@ a:hover {
     aspect-ratio: 1;
     background: var(--accent);
     transform: rotate(12deg);
+    display: none;
 }
 
 .signal__sat::before,
@@ -694,12 +732,12 @@ a:hover {
     background: var(--paper);
 }
 
-@media (min-width: 40em) {
+@media (min-width: 64em) {
     .signal__sat {
-        top: -38%;
-        left: -75%;
+        display: block;
+        top: -30%;
+        left: -55%;
     }
-
 }
 
 .signal__sat::before {
