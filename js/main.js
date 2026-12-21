@@ -36,3 +36,55 @@ stack.addEventListener('click', (event) => {
     }
 
 });
+
+// Intro stars
+const SVG_NS = "http://www.w3.org/2000/svg";
+const starGroup = document.querySelector(".intro__stars");
+
+function makeRandom(seed) {
+    let value = seed;
+    return () => {
+        value = (value * 9301 + 49297) % 233280;
+        return value / 233280;
+    };
+}
+
+function drawStars(group, seed, count, centerX, centerY, minDistance, maxDistance) {
+    const random = makeRandom(seed);
+
+    for (let i = 0; i < count; i++) {
+        const angle = random() * Math.PI * 2;
+        const distance = minDistance + random() * (maxDistance - minDistance);
+        const size = random() < 0.2 ? 7 : 4;
+
+        const star = document.createElementNS(SVG_NS, 'rect');
+        star.setAttribute('x', Math.round(centerX + Math.cos(angle) * distance).toString());
+        star.setAttribute('y', Math.round(centerY + Math.sin(angle) * distance).toString());
+        star.setAttribute('width', size);
+        star.setAttribute('height', size);
+        group.append(star);
+    }
+}
+
+drawStars(document.querySelector('.intro__scene--desktop .intro__stars'), 21, 200,
+    -420, 460, 460, 2250);
+drawStars(document.querySelector('.intro__stars--phone'), 23, 450,
+    1150, 1550, 420, 3300);
+
+// Intro motion
+const scenes = document.querySelectorAll(".intro__scene");
+
+function applyMotionPreference() {
+    if (reduceMotion.matches) {
+        scenes.forEach((scene) => {
+            scene.setCurrentTime(7);
+            scene.pauseAnimations();
+        })
+
+    } else {
+        scenes.forEach(scene => scene.unpauseAnimations());
+    }
+}
+
+applyMotionPreference();
+reduceMotion.addEventListener('change', applyMotionPreference)

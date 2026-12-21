@@ -40,8 +40,102 @@
 </header>
 
 <main id="main">
-    <section id="intro" class="theme-ink" aria-labelledby="intro-title">
-        <div class="u-container">
+    <section id="intro" class="intro theme-ink" aria-labelledby="intro-title">
+        <svg class="intro__scene intro__scene--desktop" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"
+             aria-hidden="true">
+            <defs>
+                <mask id="night-side">
+                    <rect x="0" y="0" width="1600" height="900" fill="white"/>
+                    <circle cx="-420" cy="460" r="1640" fill="black"></circle>
+                </mask>
+
+                <path id="ring-inner" d="M960 460a260 90 0 1 0 520 0a260 90 0 1 0 -520 0"/>
+                <path id="ring-outer" d="M840 460a380 165 0 1 0 760 0a380 165 0 1 0 -760 0"/>
+
+                <clipPath id="front-half">
+                    <rect x="-1780" y="460" width="6000" height="3000"/>
+                </clipPath>
+
+                <g id="travellers">
+                    <rect class="intro__sat" x="-12" y="-12" width="24" height="24">
+                        <animateMotion dur="22s" repeatCount="indefinite">
+                            <mpath href="#ring-inner"/>
+                        </animateMotion>
+                    </rect>
+                    <circle class="intro__moon" r="20">
+                        <animateMotion dur="34s" repeatCount="indefinite">
+                            <mpath href="#ring-outer"/>
+                        </animateMotion>
+                    </circle>
+                </g>
+            </defs>
+            <g class="intro__stars"></g>
+            <circle class="intro__sun" cx="-420" cy="460" r="440"/>
+            <circle class="intro__halo" cx="-420" cy="460" r="490"/>
+            <circle class="intro__orbit" cx="-420" cy="460" r="1640"/>
+            <circle class="intro__trail" cx="-420" cy="460" r="1640"/>
+
+            <g class="intro__rings" transform="rotate(-18 1220 460)">
+                <path d="M960 460A260 90 0 0 1 1480 460"/>
+                <path d="M840 460A380 165 0 0 1 1600 460"/>
+                <use href="#travellers"/>
+            </g>
+            <circle class="intro__earth" cx="1220" cy="460" r="140"/>
+            <circle class="intro__night" cx="1220" cy="460" r="140" mask="url(#night-side)"></circle>
+            <g class="intro__rings" transform="rotate(-18 1220 460)">
+                <path d="M960 460A260 90 0 0 0 1480 460"/>
+                <path d="M840 460A380 165 0 0 0 1600 460"/>
+                <use href="#travellers" clip-path="url(#front-half)"/>
+            </g>
+        </svg>
+
+        <svg class="intro__scene intro__scene--phone" viewBox="450 -30 1400 1520" preserveAspectRatio="xMidYMid slice"
+             aria-hidden="true">
+            <defs>
+                <mask id="night-side-phone">
+                    <rect x="450" y="-30" width="1400" height="1520" fill="white"/>
+                    <circle cx="1150" cy="1550" r="1080" fill="black"/>
+                </mask>
+                <path id="ring-inner-phone" d="M838 470a312 108 0 1 0 624 0a312 108 0 1 0 -624 0"/>
+                <path id="ring-outer-phone" d="M694 470a456 198 0 1 0 912 0a456 198 0 1 0 -912 0"/>
+                <clipPath id="front-half-phone">
+                    <rect x="-1850" y="470" width="6000" height="3000"/>
+                </clipPath>
+                <g id="travellers-phone">
+                    <rect class="intro__sat" x="-14" y="-14" width="28" height="28">
+                        <animateMotion dur="22s" repeatCount="indefinite">
+                            <mpath href="#ring-inner-phone"/>
+                        </animateMotion>
+                    </rect>
+                    <circle class="intro__moon" r="24">
+                        <animateMotion dur="34s" repeatCount="indefinite">
+                            <mpath href="#ring-outer-phone"/>
+                        </animateMotion>
+                    </circle>
+                </g>
+            </defs>
+
+            <g class="intro__stars intro__stars--phone"></g>
+            <circle class="intro__sun" cx="1150" cy="1550" r="280"/>
+            <circle class="intro__halo" cx="1150" cy="1550" r="325"/>
+            <circle class="intro__orbit" cx="1150" cy="1550" r="1080"/>
+            <circle class="intro__trail" cx="1150" cy="1550" r="1080"/>
+
+            <g class="intro__rings" transform="rotate(-18 1150 470)">
+                <path d="M838 470A312 108 0 0 1 1462 470"/>
+                <path d="M694 470A456 198 0 0 1 1606 470"/>
+                <use href="#travellers-phone"/>
+            </g>
+            <circle class="intro__earth" cx="1150" cy="470" r="170"/>
+            <circle class="intro__night" cx="1150" cy="470" r="170" mask="url(#night-side-phone)"/>
+            <g class="intro__rings" transform="rotate(-18 1150 470)">
+                <path d="M838 470A312 108 0 0 0 1462 470"/>
+                <path d="M694 470A456 198 0 0 0 1606 470"/>
+                <use href="#travellers-phone" clip-path="url(#front-half-phone)"/>
+            </g>
+        </svg>
+
+        <div class="u-container flow intro__content">
             <h1 id="intro-title">tech made for humans, by humans</h1>
             <p>TK: The Code Artisan is a studio based in India</p>
             <a class="button button--primary" href="#work">TK: See our work</a>

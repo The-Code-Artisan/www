@@ -161,7 +161,12 @@ a:hover {
 
 /*Sections*/
 .site-header {
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    z-index: 2;
     padding-block: var(--space-s-m);
+    background: transparent;
 }
 
 .site-header__inner {
@@ -192,6 +197,143 @@ a:hover {
     font-weight: 700;
     font-size: var(--step-1);
     text-decoration: none;
+}
+
+/*Intro*/
+.intro {
+    position: relative;
+    overflow: hidden;
+    min-height: 85svh;
+    padding-block: calc(var(--space-3xl) + var(--space-xl-2xl)) var(--space-2xl-3xl);
+}
+
+.intro__scene {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.intro__scene--phone {
+    display: none;
+}
+
+@media (orientation: portrait) {
+    .intro {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        padding-block-end: 0;
+    }
+
+    .intro__scene--desktop {
+        display: none;
+    }
+
+    .intro__scene--phone {
+        display: block;
+        position: static;
+        order: 1;
+        height: auto;
+        aspect-ratio: 1400/1520;
+        margin-block-start: calc(var(--space-l) * -1);
+        overflow: visible;
+    }
+}
+
+.intro__content {
+    position: relative;
+    z-index: 1;
+}
+
+.intro h1 {
+    max-width: 16ch;
+    font-size: var(--step-4);
+}
+
+.intro__sun {
+    fill: var(--accent);
+}
+
+.intro__halo {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    opacity: 0.35;
+}
+
+.intro__orbit {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: 2;
+    opacity: 0.55;
+}
+
+.intro__trail {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: 4;
+    stroke-dasharray: 6 40;
+    opacity: 0.45;
+}
+
+@keyframes trail {
+    to {
+        stroke-dashoffset: -46;
+    }
+}
+
+.intro__earth {
+    fill: var(--earth);
+}
+
+.intro__night {
+    fill: var(--ink);
+    opacity: 0.42;
+}
+
+.intro__stars {
+    fill: var(--paper);
+    opacity: 0.55;
+    transform-box: view-box;
+    transform-origin: -420px 460px;
+}
+
+.intro__stars--phone {
+    transform-origin: 1150px 1550px;
+}
+
+@keyframes sky {
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .intro__stars {
+        animation: sky 900s linear infinite;
+    }
+
+    .intro__trail {
+        animation: trail 5s linear infinite;
+    }
+}
+
+.intro__rings {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: 2;
+    stroke-opacity: 0.55;
+}
+
+.intro__sat {
+    fill: var(--accent);
+    stroke: none;
+}
+
+.intro__moon {
+    fill: var(--paper);
+    stroke: none;
 }
 
 /*Work*/
