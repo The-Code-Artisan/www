@@ -217,7 +217,6 @@ a:hover {
     position: relative;
     display: grid;
     align-content: center;
-    padding-block: var(--space-3xl);
     overflow: hidden;
     min-height: 100svh;
     padding-block: calc(var(--space-3xl) + var(--space-xl-2xl)) var(--space-2xl-3xl);
