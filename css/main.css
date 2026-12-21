@@ -378,6 +378,7 @@ a:hover {
 .work__stack {
     --flow-space: var(--space-l);
     display: grid;
+    grid-template-rows: auto auto;
     view-transition-name: projects;
 }
 
@@ -387,12 +388,10 @@ a:hover {
 }
 
 .work__stack > .project {
-    grid-area: 1/1;
-}
-
-.project {
-    display: flex;
-    flex-direction: column;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    display: grid;
+    grid-template-rows: subgrid;
 }
 
 .project:not(.is-active) {
@@ -404,7 +403,6 @@ a:hover {
     border: 3px solid var(--ink);
     border-radius: 2rem;
     overflow: hidden;
-    flex: 1;
 }
 
 .project__media {
@@ -808,4 +806,8 @@ a:hover {
 .site-footer__badge img {
     height: 42px;
     width: auto;
+}
+
+.contact__lead {
+    text-wrap: pretty;
 }
