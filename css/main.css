@@ -224,6 +224,8 @@ a:hover {
 
 .intro__lead {
     --flow-space: var(--space-s);
+    max-width: 52ch;
+    text-wrap: pretty;
 }
 
 .intro .button-row {
@@ -372,9 +374,6 @@ a:hover {
     padding-block: var(--space-xl-2xl);
 }
 
-.work__lead {
-    --flow-space: var(--space-xs);
-}
 
 .work__stack {
     --flow-space: var(--space-l);
@@ -463,9 +462,15 @@ a:hover {
     font-weight: 700;
 }
 
+.project__meta {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2xs);
+    font-size: var(--step--1);
+}
+
 .status {
     display: inline-block;
-    margin-inline-end: var(--space-3xs);
     padding: 0.1em 0.75em;
     border-radius: 999px;
     background: var(--ink);
