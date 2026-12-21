@@ -3,8 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="TK:">
-    <title>The Code Artisan</title>
+    <meta name="description"
+          content="The Code Artisan is a studio in India building websites, apps and backends for people who care about quality. No templates, no AI slop.">
+    <title>The Code Artisan · Artisanal software studio</title>
+    <link rel="canonical" href="https://thecodeartisan.com/">
+    <meta name="theme-color" content="#1b1c1d">
+
+    <!--Sharing previews (WhatsApp, LinkedIn, X)-->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Code Artisan">
+    <meta property="og:title" content="The Code Artisan · Artisanal software studio">
+    <meta property="og:description"
+          content="The Code Artisan is a studio in India building websites, apps and backends for people who care about quality. No templates, no AI slop.">
+    <meta property="og:url" content="https://thecodeartisan.com/">
+    <meta property="og:image" content="https://thecodeartisan.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The Code Artisan: tech made for humans, by humans">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!--Structured data for search engines and AI answers-->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": "https://thecodeartisan.com/#studio",
+                    "name": "The Code Artisan",
+                    "url": "https://thecodeartisan.com/",
+                    "description": "The Code Artisan is a studio in India building websites, apps and backends for people who care about quality. No templates, no AI slop.",
+                    "email": "dev@thecodeartisan.com",
+                    "image": "https://thecodeartisan.com/images/og-image.jpg",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressCountry": "IN"
+                    },
+                    "areaServed": "Worldwide",
+                    "knowsAbout": [
+                        "Web development",
+                        "Mobile app development",
+                        "Backend development",
+                        "Web design"
+                    ],
+                    "member": [
+                        {
+                            "@type": "Person",
+                            "name": "Prajjwal",
+                            "url": "https://prajjwal.me",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/prajjwaldimri/",
+                                "https://github.com/prajjwaldimri"
+                            ]
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "Pranay",
+                            "url": "https://www.pranayhpatle.online",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/pranayhpatle/",
+                                "https://github.com/patlepranay"
+                            ]
+                        },
+                        {
+                            "@type": "Person",
+                            "name": "Subarna",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/subarnadhar/",
+                                "https://github.com/subarnadhar"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://thecodeartisan.com/#website",
+                    "name": "The Code Artisan",
+                    "url": "https://thecodeartisan.com/",
+                    "publisher": {
+                        "@id": "https://thecodeartisan.com/#studio"
+                    },
+                    "inLanguage": "en"
+                }
+            ]
+        }
+    </script>
 
     <!--Fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -159,7 +243,7 @@
                                 <source srcset="images/work/hsa-india.avif" type="image/avif">
                                 <img class="project__photo" src="images/work/hsa-india.webp"
                                      alt="HSA India home page, with the headline &ldquo;Driving Business Excellence Through Precision&rdquo; over a glass office building"
-                                     width="860" height="800">
+                                     width="860" height="800" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="project__body flow">
@@ -206,7 +290,7 @@
                                 <source srcset="images/work/rickshaw-mitra.avif" type="image/avif">
                                 <img class="project__photo" src="images/work/rickshaw-mitra.webp"
                                      alt="Rickshaw Mitra home page, with a cartoon auto-rickshaw and options for prepaid and shared rides"
-                                     width="960" height="869">
+                                     width="960" height="869" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="project__body flow">
@@ -254,7 +338,7 @@
                                 <source srcset="images/work/uttarakhand-schools.avif" type="image/avif">
                                 <img class="project__photo" src="images/work/uttarakhand-schools.webp"
                                      alt="Website of Atal Utkrisht Government Model Inter College Nagnath, with its menu and a photo of the college building"
-                                     width="900" height="869">
+                                     width="900" height="869" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="project__body flow">
@@ -301,7 +385,7 @@
                                 <source srcset="images/work/aarogya-mitra.avif" type="image/avif">
                                 <img class="project__photo" src="images/work/aarogya-mitra.webp"
                                      alt="Aarogya Mitra sign-in page: &ldquo;One workspace for your whole hospital&rdquo;, with departments, admissions and role-based access"
-                                     width="670" height="800">
+                                     width="670" height="800" loading="lazy" decoding="async">
                             </picture>
                         </div>
                         <div class="project__body flow">
@@ -346,23 +430,33 @@
     <section id="team" class="team" aria-labelledby="team-title">
         <div class="u-container flow">
             <h2 id="team-title">team</h2>
-            <p class="team__lead">TK: one line about the team</p>
+            <p class="team__lead">What brought us together is a shared pain: mediocre design. Badly designed things
+                irritate us in
+                everyday life, and we kept seeing business websites that all looked the same and made the same
+                mistakes.</p>
 
             <ul class="team-list" role="list">
                 <li class="team-card">
                     <picture>
                         <source srcset="images/team/prajjwal.avif" type="image/avif">
-                        <img class="team-card__photo" src="images/team/prajjwal.webp" alt="" width="480" height="480">
+                        <img class="team-card__photo" src="images/team/prajjwal.webp" alt="" width="480" height="480"
+                             loading="lazy" decoding="async">
                     </picture>
                     <div class="team-card__body flow">
                         <h3>Prajjwal</h3>
-                        <p>TK: What prajjwal is best at</p>
+                        <p>An ex-founding engineer, Prajjwal loves building products from scratch and scaling them to
+                            thousands of users. He&rsquo;s happiest when a problem is still fuzzy. Off the clock,
+                            you&rsquo;ll find him gaming or at a table tennis table. He also likes writing about himself
+                            in the third person.</p>
                         <ul class="team-card__links" role="list">
                             <li><a class="button button--outline button--small"
-                                   href="https://www.linkedin.com/in/prajjwaldimri/">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="https://github.com/prajjwaldimri">GitHub</a>
+                                   href="https://www.linkedin.com/in/prajjwaldimri/" target="_blank" rel="noopener">LinkedIn<span
+                                    class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/prajjwaldimri"
+                                   target="_blank" rel="noopener">GitHub<span class="u-visually-hidden"> (opens in a new tab)</span></a>
                             </li>
-                            <li><a class="button button--outline button--small" href="https://prajjwal.me">Website</a>
+                            <li><a class="button button--outline button--small" href="https://prajjwal.me"
+                                   target="_blank" rel="noopener">Website<span class="u-visually-hidden"> (opens in a new tab)</span></a>
                             </li>
                         </ul>
                     </div>
@@ -370,17 +464,21 @@
                 <li class="team-card">
                     <picture>
                         <source srcset="images/team/pranay.avif" type="image/avif">
-                        <img class="team-card__photo" src="images/team/pranay.webp" alt="" width="480" height="480">
+                        <img class="team-card__photo" src="images/team/pranay.webp" alt="" width="480" height="480"
+                             loading="lazy" decoding="async">
                     </picture>
                     <div class="team-card__body flow">
                         <h3>Pranay</h3>
                         <p>TK: What pranay is best at</p>
                         <ul class="team-card__links" role="list">
                             <li><a class="button button--outline button--small"
-                                   href="https://www.linkedin.com/in/pranayhpatle/">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="https://github.com/patlepranay">GitHub</a>
+                                   href="https://www.linkedin.com/in/pranayhpatle/" target="_blank" rel="noopener">LinkedIn<span
+                                    class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/patlepranay"
+                                   target="_blank" rel="noopener">GitHub<span class="u-visually-hidden"> (opens in a new tab)</span></a>
                             </li>
-                            <li><a class="button button--outline button--small" href="https://www.pranayhpatle.online">Website</a>
+                            <li><a class="button button--outline button--small" href="https://www.pranayhpatle.online"
+                                   target="_blank" rel="noopener">Website<span class="u-visually-hidden"> (opens in a new tab)</span></a>
                             </li>
                         </ul>
                     </div>
@@ -388,15 +486,18 @@
                 <li class="team-card">
                     <picture>
                         <source srcset="images/team/subarna.avif" type="image/avif">
-                        <img class="team-card__photo" src="images/team/subarna.webp" alt="" width="480" height="480">
+                        <img class="team-card__photo" src="images/team/subarna.webp" alt="" width="480" height="480"
+                             loading="lazy" decoding="async">
                     </picture>
                     <div class="team-card__body flow">
                         <h3>Subarna</h3>
                         <p>TK: What subarna is good at</p>
                         <ul class="team-card__links" role="list">
                             <li><a class="button button--outline button--small"
-                                   href="https://www.linkedin.com/in/subarnadhar/">LinkedIn</a></li>
-                            <li><a class="button button--outline button--small" href="https://github.com/subarnadhar">GitHub</a>
+                                   href="https://www.linkedin.com/in/subarnadhar/" target="_blank" rel="noopener">LinkedIn<span
+                                    class="u-visually-hidden"> (opens in a new tab)</span></a></li>
+                            <li><a class="button button--outline button--small" href="https://github.com/subarnadhar"
+                                   target="_blank" rel="noopener">GitHub<span class="u-visually-hidden"> (opens in a new tab)</span></a>
                             </li>
                         </ul>
                     </div>
@@ -407,8 +508,8 @@
 
     <section id="contact" class="contact theme-ink" aria-labelledby="contact-title">
         <div class="u-container flow">
-            <h2 id="contact-title">TK: closing line</h2>
-            <p class="contact__lead">TK: one sentence inviting people to start</p>
+            <h2 id="contact-title">earth to reader</h2>
+            <p class="contact__lead">Like what you see? Let&rsquo;s build something for you.</p>
 
             <div class="contact__actions">
                 <a href="https://wa.me" class="button button--primary">WhatsApp us</a>
@@ -430,8 +531,10 @@
 <footer class="site-footer">
     <div class="u-container site-footer__inner">
         <p>© 2026 the code artisan · made by hand in India</p>
-        <a class="site-footer__badge" target="_blank" href="https://notbyai.fyi">
-            <img src="images/not-by-ai.svg" alt="Developed by a human, not by AI" width="131" height="42">
+        <a class="site-footer__badge" href="https://notbyai.fyi" target="_blank" rel="noopener">
+            <img src="images/not-by-ai.svg" alt="Developed by a human, not by AI" width="131" height="42" loading="lazy"
+                 decoding="async">
+            <span class="u-visually-hidden"> (opens in a new tab)</span>
         </a>
     </div>
 </footer>

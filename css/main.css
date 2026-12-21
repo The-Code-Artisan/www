@@ -654,6 +654,7 @@ a:hover {
 
 .contact__lead {
     --flow-space: var(--space-xs);
+    text-wrap: pretty;
 }
 
 .contact__actions {
